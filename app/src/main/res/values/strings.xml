@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">DragonDroid</string>
+    <string name="nav_dashboard">Dashboard</string>
+    <string name="nav_device_library">Device Library</string>
+    <string name="nav_firmware_center">Firmware Center</string>
+    <string name="nav_flash_center">Flash Center</string>
+    <string name="nav_vm_manager">VM Manager</string>
+    <string name="nav_virtual_phone">Virtual Phone</string>
+    <string name="nav_ai_control">AI Control Center</string>
+    <string name="nav_settings_diagnostics">Settings &amp; Diagnostics</string>
+</resources>

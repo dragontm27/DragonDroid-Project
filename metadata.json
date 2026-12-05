@@ -1,0 +1,6 @@
+{
+  "name": "DragonDroid",
+  "description": "Android-on-Android virtualization, Samsung firmware analysis, and virtual flashing engineering workstation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
